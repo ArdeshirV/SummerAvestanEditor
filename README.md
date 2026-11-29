@@ -20,9 +20,9 @@ UTF-32 LE/BE. Invalid UTF data is rejected instead of silently replaced. All
 settings, language data, readings, Unicode character names, and user-visible
 strings are embedded from the `assets/` directory through Qt resources.
 
-### Summer Avestan Editor V 1.0 on Linux Desktop
+### Summer Avestan Editor V 1.1.0 on Linux Desktop
 
-![Summer Avestan Editor V 1.0 on Linux Desktop](img/SummerAvestanEditor.png)
+![Summer Avestan Editor V 1.1.0 on Linux Desktop](img/SummerAvestanEditor.png)
 
 
 ## Run and build
@@ -67,6 +67,37 @@ incomplete Qt plugin CMake metadata (a dangling GTK3 platform-theme target),
 which makes `find_package(Qt6)` fail before compilation; the qmake project is
 the canonical, working build path. Android packaging follows the usual Qt for
 Android workflow (`androiddeployqt` with the Android SDK/NDK).
+
+## Distribution layout
+
+After `make all`, each target platform is placed in its own subdirectory under
+`dist/` and ships with its runtime dependencies:
+
+```text
+dist/
+├── Linux-amd64/
+│   ├── SummerAvestanEditor-Linux-amd64
+│   ├── libQt6Core.so.6
+│   ├── libQt6Gui.so.6
+│   ├── libQt6Widgets.so.6
+│   ├── libQt6DBus.so.6
+│   └── run.sh
+├── Windows-amd64/
+│   ├── SummerAvestanEditor-Windows-amd64.exe
+│   ├── Qt6*.dll
+│   ├── libstdc++-6.dll
+│   ├── libwinpthread-1.dll
+│   ├── opengl32sw.dll
+│   └── platforms/ imageformats/ iconengines/ styles/ tls/ ...
+├── Termux-arm64/
+│   └── SummerAvestanEditor-Termux-arm64
+└── Android-arm64/
+    └── SummerAvestanEditor-Android-arm64.apk
+```
+
+Windows dependencies are bundled automatically via `windeployqt` (run under Wine on
+Linux). Linux dependencies are bundled as shared objects with a `run.sh` launcher
+that sets `LD_LIBRARY_PATH`.
 
 ## Desktop and portable Linux builds
 
