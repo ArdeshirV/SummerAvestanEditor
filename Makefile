@@ -26,7 +26,7 @@
 # ==============================================================================
 
 APP     ?= SummerAvestanEditor
-VERSION ?= 1.0
+VERSION ?= 1.1.0
 PROJECT ?= AvestanEditor.pro
 DIST    ?= dist
 JOBS    ?= $(shell nproc 2>/dev/null || echo 2)
@@ -105,8 +105,16 @@ define qt_build
 		if [ "$(1)" = "Termux" ]; then \
 	   echo ">>> $(1)-$(2) Android shared library verified: $$(file -b "$$binary")"; \
 	 fi; \
-	 mkdir -p "$(DIST)"; cp "$$binary" "$(DIST)/$(APP)-$(1)-$(2)$(5)"; \
-	 echo ">>> $(DIST)/$(APP)-$(1)-$(2)$(5)"
+	 mkdir -p "$(DIST)/$(1)-$(2)"; cp "$$binary" "$(DIST)/$(1)-$(2)/$(APP)-$(1)-$(2)$(5)"; \
+	 if [ "$(1)" = "Linux" ]; then \
+	   for lib in libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libQt6DBus.so.6; do \
+	     src="/usr/lib/x86_64-linux-gnu/$$lib"; \
+	     [ -f "$$src" ] && cp "$$src" "$(DIST)/$(1)-$(2)/" || true; \
+	   done; \
+	   printf '#!/bin/sh\ncd "$$(dirname "$$0")"\nexport LD_LIBRARY_PATH="$$PWD:$$LD_LIBRARY_PATH"\nexec "./$(APP)-$(1)-$(2)$(5)" "$$@"\n' > "$(DIST)/$(1)-$(2)/run.sh"; \
+	   chmod +x "$(DIST)/$(1)-$(2)/run.sh"; \
+	 fi; \
+	 echo ">>> $(DIST)/$(1)-$(2)/$(APP)-$(1)-$(2)$(5)"
 endef
 
 # Native desktop builds --------------------------------------------------------
@@ -161,9 +169,13 @@ windows-amd64:
 	@cmake --build "$(WINDOWS_CMAKE_BUILD_DIR)" -j"$(JOBS)"
 	@test -f "$(WINDOWS_CMAKE_BUILD_DIR)/AvestanEditor.exe" \
 		|| { echo "error: expected $(WINDOWS_CMAKE_BUILD_DIR)/AvestanEditor.exe was not produced"; exit 1; }
-	@mkdir -p "$(DIST)"
-	@cp "$(WINDOWS_CMAKE_BUILD_DIR)/AvestanEditor.exe" "$(DIST)/$(APP)-Windows-amd64.exe"
-	@echo ">>> $(DIST)/$(APP)-Windows-amd64.exe"
+	@mkdir -p "$(DIST)/Windows-amd64"
+	@cp "$(WINDOWS_CMAKE_BUILD_DIR)/AvestanEditor.exe" "$(DIST)/Windows-amd64/$(APP)-Windows-amd64.exe"
+	@if command -v wine >/dev/null 2>&1 && [ -f "$(WINDOWS_CMAKE_TARGET_QT)/bin/windeployqt.exe" ]; then \
+		echo ">>> Bundling Windows dependencies via windeployqt"; \
+		cd "$(DIST)/Windows-amd64" && wine "$(WINDOWS_CMAKE_TARGET_QT)/bin/windeployqt.exe" --no-translations --no-system-d3d-compiler "$(APP)-Windows-amd64.exe" >/dev/null 2>&1 || true; \
+	fi
+	@echo ">>> $(DIST)/Windows-amd64/$(APP)-Windows-amd64.exe"
 
 # Android builds ---------------------------------------------------------------
 
@@ -205,8 +217,9 @@ define android_build
 			$(if $(ANDROID_NDK_ROOT),--ndk "$(ANDROID_NDK_ROOT)",); \
 		package=$$(find "$(CURDIR)/$(DIST)/build/Android-$(1)" -name '*.$(if $(filter aab,$(ANDROID_PACKAGE_TYPE)),aab,apk)' | head -n 1); \
 		test -n "$$package" || { echo "error: androiddeployqt produced no $(ANDROID_PACKAGE_TYPE) package"; exit 1; }; \
-		cp "$$package" "$(CURDIR)/$(DIST)/$(APP)-Android-$(1).$(if $(filter aab,$(ANDROID_PACKAGE_TYPE)),aab,apk)"; \
-		echo ">>> $(DIST)/$(APP)-Android-$(1).$(if $(filter aab,$(ANDROID_PACKAGE_TYPE)),aab,apk)"; \
+		mkdir -p "$(CURDIR)/$(DIST)/Android-$(1)"; \
+		cp "$$package" "$(CURDIR)/$(DIST)/Android-$(1)/$(APP)-Android-$(1).$(if $(filter aab,$(ANDROID_PACKAGE_TYPE)),aab,apk)"; \
+		echo ">>> $(DIST)/Android-$(1)/$(APP)-Android-$(1).$(if $(filter aab,$(ANDROID_PACKAGE_TYPE)),aab,apk)"; \
 	else \
 		echo "note: $(ANDROIDDEPLOYQT) not found; native libraries were built but no APK was packaged."; \
 		find "$(DIST)/build/Android-$(1)" -name 'libavestan-editor_*.so' -exec cp {} "$(DIST)/" \; ; \
