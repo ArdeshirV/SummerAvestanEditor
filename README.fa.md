@@ -23,7 +23,7 @@ BOM باز کنید، ویرایش کنید و ذخیره کنید. داده‌�
 
 ### ویرایش‌گر اوستایی در محیط لینوکس در حال اجرا:
 <div dir="rtl">
-  <img alt="Summer Avestan Editor V 1.0 on Linux Desktop" src="img/SummerAvestanEditor.png">
+  <img alt="Summer Avestan Editor V 1.1.0 on Linux Desktop" src="img/SummerAvestanEditor.png">
 </div>
 
 
@@ -75,11 +75,42 @@ Qt را همراه دارند (یک هدف GTK3 آویزان)، و همین با
 (`androiddeployqt` همراه با Android SDK/NDK) پیروی می‌کند.
 
 
+## چیدمان بستهٔ توزیع
+
+پس از `make all`، هر سیستم مقصد در زیرپوشهٔ جداگانه‌ای در `dist/` قرار می‌گیرد و
+وابستگی‌های زمان اجرا را همراه خود دارد:
+
+```text
+dist/
+├── Linux-amd64/
+│   ├── SummerAvestanEditor-Linux-amd64
+│   ├── libQt6Core.so.6
+│   ├── libQt6Gui.so.6
+│   ├── libQt6Widgets.so.6
+│   ├── libQt6DBus.so.6
+│   └── run.sh
+├── Windows-amd64/
+│   ├── SummerAvestanEditor-Windows-amd64.exe
+│   ├── Qt6*.dll
+│   ├── libstdc++-6.dll
+│   ├── libwinpthread-1.dll
+│   ├── opengl32sw.dll
+│   └── platforms/ imageformats/ iconengines/ styles/ tls/ ...
+├── Termux-arm64/
+│   └── SummerAvestanEditor-Termux-arm64
+└── Android-arm64/
+    └── SummerAvestanEditor-Android-arm64.apk
+```
+
+وابستگی‌های ویندوز به‌صورت خودکار با `windeployqt` (در لینوکس زیر Wine) بسته‌بندی
+می‌شوند. وابستگی‌های لینوکس به‌صورت کتابخانه‌های اشتراکی همراه با یک راه‌انداز
+`run.sh` بسته‌بندی می‌شوند که `LD_LIBRARY_PATH` را تنظیم می‌کند.
+
 ## لطفاً کمک مالی کنید!
 
 از هرگونه کمک مالی‌ای که بتوانید به پروژهٔ ما اهدا کنید، صمیمانه سپاسگزاریم.
 
-![کد QR کمک مالی اتریوم](assets/ethereum-donation.png)
+![Ethereum donation QR code](https://github.com/ArdeshirV/SummerAvestanEditor/raw/main/assets/ethereum-donation.png)
 
 Ethereum `0x6E6465394D14975956cd1BD37ab4E35F2C60300E`
 

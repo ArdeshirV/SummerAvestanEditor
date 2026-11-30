@@ -113,7 +113,7 @@ using them on production systems.
 
 We truly appreciate and thank you for any donation you can give to our project.
 
-![Ethereum donation QR code](assets/ethereum-donation.png)
+![Ethereum donation QR code](https://github.com/ArdeshirV/SummerAvestanEditor/raw/main/assets/ethereum-donation.png)
 
 Ethereum `0x6E6465394D14975956cd1BD37ab4E35F2C60300E`
 
