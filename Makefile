@@ -26,7 +26,7 @@
 # ==============================================================================
 
 APP     ?= SummerAvestanEditor
-VERSION ?= 1.1.0
+VERSION ?= 1.1.1
 PROJECT ?= AvestanEditor.pro
 DIST    ?= dist
 JOBS    ?= $(shell nproc 2>/dev/null || echo 2)
