@@ -2,7 +2,7 @@
   "application": {
     "id": "org.ardeshirv.cuneiform",
     "name": "Summer Avestan Editor",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "icon": "img/Icon.png",
     "project_url": "https://github.com/ArdeshirV/SummerAvestanEditor",
     "author_handle": "@ArdeshirV",
@@ -13,7 +13,7 @@
     "placeholder": "Open or start a Unicode text document…",
     "empty": "",
     "right_to_left": "RTL",
-    "right_to_left_mark": "\u200F",
+    "right_to_left_mark": "‏",
     "open": "Open",
     "save": "Save",
     "save_as": "Save As",
@@ -143,7 +143,22 @@
     "System"
   ],
   "font_size_options": [
-    "8", "9", "10", "11", "12", "13", "14", "16", "18", "20", "24", "28", "32", "36", "48", "64"
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "16",
+    "18",
+    "20",
+    "24",
+    "28",
+    "32",
+    "36",
+    "48",
+    "64"
   ],
   "right_to_left_default": true,
   "theme_palettes": {

@@ -20,9 +20,9 @@ UTF-32 LE/BE. Invalid UTF data is rejected instead of silently replaced. All
 settings, language data, readings, Unicode character names, and user-visible
 strings are embedded from the `assets/` directory through Qt resources.
 
-### Summer Avestan Editor V 1.1.0 on Linux Desktop
+### Summer Avestan Editor V 1.1.1 on Linux Desktop
 
-![Summer Avestan Editor V 1.1.0 on Linux Desktop](img/SummerAvestanEditor.png)
+![Summer Avestan Editor V 1.1.1 on Linux Desktop](img/SummerAvestanEditor.png)
 
 
 ## Run and build

@@ -23,7 +23,7 @@ BOM باز کنید، ویرایش کنید و ذخیره کنید. داده‌�
 
 ### ویرایش‌گر اوستایی در محیط لینوکس در حال اجرا:
 <div dir="rtl">
-  <img alt="Summer Avestan Editor V 1.1.0 on Linux Desktop" src="img/SummerAvestanEditor.png">
+  <img alt="Summer Avestan Editor V 1.1.1 on Linux Desktop" src="img/SummerAvestanEditor.png">
 </div>
 
 
