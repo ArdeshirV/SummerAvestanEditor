@@ -5,7 +5,11 @@ find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets)
 
 qt_standard_project_setup()
 
-qt_add_executable(AvestanEditor
+if(MINGW)
+  add_link_options(-mwindows)
+endif()
+
+qt_add_executable(AvestanEditor WIN32
     src/main.cpp
     src/mainwindow.cpp
     src/dialogs.cpp

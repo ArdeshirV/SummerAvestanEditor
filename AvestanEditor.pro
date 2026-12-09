@@ -29,4 +29,6 @@ android {
 
 win32 {
     RC_FILE = $$PWD/avestan-editor.rc
+    CONFIG -= console
+    QMAKE_LFLAGS += -mwindows
 }
