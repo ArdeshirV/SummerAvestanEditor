@@ -122,3 +122,187 @@
 2026-11-23 21:01:15,851 - aqt.installer - INFO - installer 130665580963712 Finished installation of opengl32sw-64-mesa_11_2_2-signed_sha256.7z in 323.17931742
 2026-11-23 21:07:38,340 - aqt.installer - INFO - installer 137941710837632 Finished installation of qttools-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 951.62011060
 2026-11-23 21:08:07,427 - aqt.installer - INFO - installer 136673554999168 Finished installation of qtbase-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 980.71360026
+2026-12-13 10:24:58,253 - aqt.helper - DEBUG - helper 125048466909056 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/Updates.xml.sha256
+2026-12-13 10:26:54,353 - aqt.helper - DEBUG - helper 129905178789760 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/Updates.xml.sha256
+2026-12-13 10:27:14,978 - aqt.main - INFO - installer 129931340937088 aqtinstall(aqt) v3.3.0 on Python 3.14.7 [CPython GCC 14.3.0]
+2026-12-13 10:27:14,979 - aqt.helper - DEBUG - helper 129931340937088 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/Updates.xml.sha256
+2026-12-13 10:27:53,417 - aqt.helper - DEBUG - helper 129931340937088 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/extensions/qtwebengine/6102/clang_64/Updates.xml.sha256
+2026-12-13 10:27:55,527 - aqt.archives - INFO - archives 129931340937088 Found extension qtwebengine
+2026-12-13 10:27:55,528 - aqt.helper - DEBUG - helper 129931340937088 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/extensions/qtpdf/6102/clang_64/Updates.xml.sha256
+2026-12-13 10:27:57,307 - aqt.archives - INFO - archives 129931340937088 Found extension qtpdf
+2026-12-13 10:27:57,860 - aqt.helper - DEBUG - helper 133553001482112 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:27:57,860 - aqt.helper - DEBUG - helper 127693138753408 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtbase-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:27:57,861 - aqt.helper - DEBUG - helper 139064054216576 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttools-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:27:57,861 - aqt.helper - DEBUG - helper 136559230154624 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtdeclarative-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:27:58,456 - aqt.helper - INFO - helper 127693138753408 Downloading qtbase...
+2026-12-13 10:27:58,457 - aqt.installer - DEBUG - installer 127693138753408 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtbase-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:27:59,001 - aqt.helper - INFO - helper 139064054216576 Downloading qttools...
+2026-12-13 10:27:59,001 - aqt.installer - DEBUG - installer 139064054216576 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttools-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:27:59,488 - aqt.helper - DEBUG - helper 127693138753408 Asked to redirect(302) to: https://www.nic.funet.fi/pub/mirrors/download.qt-project.org/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtbase-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:27:59,488 - aqt.helper - INFO - helper 127693138753408 Redirected: www.nic.funet.fi
+2026-12-13 10:27:59,738 - aqt.helper - DEBUG - helper 139064054216576 Asked to redirect(302) to: https://mirrors.20i.com/pub/qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttools-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:27:59,738 - aqt.helper - INFO - helper 139064054216576 Redirected: mirrors.20i.com
+2026-12-13 10:27:59,812 - aqt.helper - INFO - helper 136559230154624 Downloading qtdeclarative...
+2026-12-13 10:27:59,812 - aqt.installer - DEBUG - installer 136559230154624 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtdeclarative-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:27:59,827 - aqt.helper - INFO - helper 133553001482112 Downloading qtsvg...
+2026-12-13 10:27:59,827 - aqt.installer - DEBUG - installer 133553001482112 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:28:00,874 - aqt.helper - DEBUG - helper 133553001482112 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:28:00,874 - aqt.helper - INFO - helper 133553001482112 Redirected: ftp.fau.de
+2026-12-13 10:28:02,034 - aqt.helper - DEBUG - helper 136559230154624 Asked to redirect(302) to: https://qt.mirror.constant.com/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtdeclarative-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:28:02,034 - aqt.helper - INFO - helper 136559230154624 Redirected: qt.mirror.constant.com
+2026-12-13 10:28:05,386 - aqt.installer - INFO - installer 133553001482112 Finished installation of qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z in 7.52709550
+2026-12-13 10:28:05,400 - aqt.helper - DEBUG - helper 133553001482112 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:28:10,792 - aqt.helper - INFO - helper 133553001482112 Downloading qttranslations...
+2026-12-13 10:28:10,792 - aqt.installer - DEBUG - installer 133553001482112 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:28:15,867 - aqt.helper - DEBUG - helper 133553001482112 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:28:15,867 - aqt.helper - INFO - helper 133553001482112 Redirected: ftp.fau.de
+2026-12-13 10:28:30,895 - aqt.installer - INFO - installer 133553001482112 Finished installation of qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z in 25.49691467
+2026-12-13 10:29:26,656 - aqt.main - INFO - installer 130077012891520 aqtinstall(aqt) v3.3.0 on Python 3.14.7 [CPython GCC 14.3.0]
+2026-12-13 10:29:26,656 - aqt.helper - DEBUG - helper 130077012891520 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/Updates.xml.sha256
+2026-12-13 10:29:28,611 - aqt.helper - DEBUG - helper 130077012891520 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/extensions/qtwebengine/6102/clang_64/Updates.xml.sha256
+2026-12-13 10:30:12,633 - aqt.archives - INFO - archives 130077012891520 Found extension qtwebengine
+2026-12-13 10:30:12,633 - aqt.helper - DEBUG - helper 130077012891520 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/extensions/qtpdf/6102/clang_64/Updates.xml.sha256
+2026-12-13 10:30:44,984 - aqt.archives - INFO - archives 130077012891520 Found extension qtpdf
+2026-12-13 10:30:45,510 - aqt.helper - DEBUG - helper 126255232817024 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtbase-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:30:45,510 - aqt.helper - DEBUG - helper 135959666730880 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtdeclarative-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:30:45,510 - aqt.helper - DEBUG - helper 127384340739968 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:30:45,513 - aqt.helper - DEBUG - helper 124425923381120 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttools-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:30:46,431 - aqt.helper - INFO - helper 127384340739968 Downloading qtsvg...
+2026-12-13 10:30:46,432 - aqt.installer - DEBUG - installer 127384340739968 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:30:46,590 - aqt.helper - INFO - helper 124425923381120 Downloading qttools...
+2026-12-13 10:30:46,590 - aqt.installer - DEBUG - installer 124425923381120 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttools-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:30:47,587 - aqt.helper - INFO - helper 135959666730880 Downloading qtdeclarative...
+2026-12-13 10:30:47,587 - aqt.helper - INFO - helper 126255232817024 Downloading qtbase...
+2026-12-13 10:30:47,588 - aqt.helper - DEBUG - helper 127384340739968 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:30:47,588 - aqt.helper - INFO - helper 127384340739968 Redirected: ftp.fau.de
+2026-12-13 10:30:47,587 - aqt.installer - DEBUG - installer 135959666730880 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtdeclarative-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:30:47,587 - aqt.installer - DEBUG - installer 126255232817024 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtbase-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:30:47,781 - aqt.helper - DEBUG - helper 124425923381120 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttools-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:30:47,781 - aqt.helper - INFO - helper 124425923381120 Redirected: ftp.fau.de
+2026-12-13 10:30:48,543 - aqt.helper - DEBUG - helper 126255232817024 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtbase-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:30:48,543 - aqt.helper - INFO - helper 126255232817024 Redirected: ftp.fau.de
+2026-12-13 10:30:49,438 - aqt.helper - DEBUG - helper 135959666730880 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtdeclarative-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:30:49,439 - aqt.helper - INFO - helper 135959666730880 Redirected: ftp.fau.de
+2026-12-13 10:30:54,527 - aqt.installer - INFO - installer 127384340739968 Finished installation of qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z in 9.01807388
+2026-12-13 10:30:54,543 - aqt.helper - DEBUG - helper 127384340739968 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:30:57,578 - aqt.helper - INFO - helper 127384340739968 Downloading qttranslations...
+2026-12-13 10:30:57,578 - aqt.installer - DEBUG - installer 127384340739968 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:31:02,670 - aqt.helper - DEBUG - helper 127384340739968 Asked to redirect(302) to: https://www.nic.funet.fi/pub/mirrors/download.qt-project.org/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:31:02,671 - aqt.helper - INFO - helper 127384340739968 Redirected: www.nic.funet.fi
+2026-12-13 10:33:10,345 - aqt.main - INFO - installer 133745325328256 aqtinstall(aqt) v3.3.0 on Python 3.14.7 [CPython GCC 14.3.0]
+2026-12-13 10:33:10,345 - aqt.helper - DEBUG - helper 133745325328256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/Updates.xml.sha256
+2026-12-13 10:33:29,878 - aqt.helper - DEBUG - helper 133745325328256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/extensions/qtwebengine/6102/clang_64/Updates.xml.sha256
+2026-12-13 10:33:42,811 - aqt.archives - INFO - archives 133745325328256 Found extension qtwebengine
+2026-12-13 10:33:42,811 - aqt.helper - DEBUG - helper 133745325328256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/extensions/qtpdf/6102/clang_64/Updates.xml.sha256
+2026-12-13 10:33:45,253 - aqt.archives - INFO - archives 133745325328256 Found extension qtpdf
+2026-12-13 10:33:45,790 - aqt.helper - DEBUG - helper 124290569959296 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtdeclarative-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:33:45,792 - aqt.helper - DEBUG - helper 137006996297600 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:33:45,792 - aqt.helper - DEBUG - helper 138400120006528 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtbase-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:33:45,792 - aqt.helper - DEBUG - helper 126374819690368 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttools-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:33:47,139 - aqt.helper - INFO - helper 124290569959296 Downloading qtdeclarative...
+2026-12-13 10:33:47,139 - aqt.installer - DEBUG - installer 124290569959296 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtdeclarative-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:33:47,198 - aqt.helper - INFO - helper 138400120006528 Downloading qtbase...
+2026-12-13 10:33:47,198 - aqt.installer - DEBUG - installer 138400120006528 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtbase-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:33:47,246 - aqt.helper - INFO - helper 126374819690368 Downloading qttools...
+2026-12-13 10:33:47,246 - aqt.installer - DEBUG - installer 126374819690368 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttools-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:33:47,322 - aqt.helper - INFO - helper 137006996297600 Downloading qtsvg...
+2026-12-13 10:33:47,322 - aqt.installer - DEBUG - installer 137006996297600 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:33:48,828 - aqt.helper - DEBUG - helper 124290569959296 Asked to redirect(302) to: https://www.nic.funet.fi/pub/mirrors/download.qt-project.org/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtdeclarative-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:33:48,829 - aqt.helper - INFO - helper 124290569959296 Redirected: www.nic.funet.fi
+2026-12-13 10:33:48,832 - aqt.helper - DEBUG - helper 126374819690368 Asked to redirect(302) to: https://www.nic.funet.fi/pub/mirrors/download.qt-project.org/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttools-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:33:48,832 - aqt.helper - INFO - helper 126374819690368 Redirected: www.nic.funet.fi
+2026-12-13 10:33:48,834 - aqt.helper - DEBUG - helper 138400120006528 Asked to redirect(302) to: https://www.nic.funet.fi/pub/mirrors/download.qt-project.org/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtbase-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:33:48,834 - aqt.helper - INFO - helper 138400120006528 Redirected: www.nic.funet.fi
+2026-12-13 10:33:49,164 - aqt.helper - DEBUG - helper 137006996297600 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:33:49,164 - aqt.helper - INFO - helper 137006996297600 Redirected: ftp.fau.de
+2026-12-13 10:33:52,700 - aqt.installer - INFO - installer 137006996297600 Finished installation of qtsvg-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z in 6.90982191
+2026-12-13 10:33:52,713 - aqt.helper - DEBUG - helper 137006996297600 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z.sha256
+2026-12-13 10:33:54,908 - aqt.helper - INFO - helper 137006996297600 Downloading qttranslations...
+2026-12-13 10:33:54,908 - aqt.installer - DEBUG - installer 137006996297600 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:33:59,299 - aqt.helper - DEBUG - helper 137006996297600 Asked to redirect(302) to: https://www.nic.funet.fi/pub/mirrors/download.qt-project.org/online/qtsdkrepository/mac_x64/desktop/qt6_6102/qt6_6102/qt.qt6.6102.clang_64/6.10.2-0-202601261210qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z
+2026-12-13 10:33:59,299 - aqt.helper - INFO - helper 137006996297600 Redirected: www.nic.funet.fi
+2026-12-13 10:34:41,632 - aqt.installer - INFO - installer 137006996297600 Finished installation of qttranslations-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z in 48.92051942
+2026-12-13 10:37:13,917 - aqt.installer - INFO - installer 138400120006528 Finished installation of qtbase-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z in 208.12732615
+2026-12-13 10:38:00,526 - aqt.installer - INFO - installer 126374819690368 Finished installation of qttools-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z in 254.73571589
+2026-12-13 10:41:25,548 - aqt.installer - INFO - installer 124290569959296 Finished installation of qtdeclarative-MacOS-MacOS_15-Clang-MacOS-MacOS_15-X86_64-ARM64.7z in 459.75968017
+2026-12-13 10:41:25,879 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QmlAssetDownloader.pc
+2026-12-13 10:41:25,879 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickDialogs2QuickImpl.pc
+2026-12-13 10:41:25,880 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Xml.pc
+2026-12-13 10:41:25,885 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Quick.pc
+2026-12-13 10:41:25,885 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6DBus.pc
+2026-12-13 10:41:25,886 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Qml.pc
+2026-12-13 10:41:25,886 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2UniversalStyleImpl.pc
+2026-12-13 10:41:25,886 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2Universal.pc
+2026-12-13 10:41:25,887 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6UiTools.pc
+2026-12-13 10:41:25,889 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Concurrent.pc
+2026-12-13 10:41:25,894 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6LabsSharedImage.pc
+2026-12-13 10:41:25,894 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2Impl.pc
+2026-12-13 10:41:25,894 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Designer.pc
+2026-12-13 10:41:25,898 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickTemplates2.pc
+2026-12-13 10:41:25,898 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6LabsSettings.pc
+2026-12-13 10:41:25,898 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Test.pc
+2026-12-13 10:41:25,902 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2MacOSStyleImpl.pc
+2026-12-13 10:41:25,902 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Help.pc
+2026-12-13 10:41:25,904 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QmlWorkerScript.pc
+2026-12-13 10:41:25,904 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Linguist.pc
+2026-12-13 10:41:25,905 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickTest.pc
+2026-12-13 10:41:25,905 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2BasicStyleImpl.pc
+2026-12-13 10:41:25,905 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2Imagine.pc
+2026-12-13 10:41:25,906 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickDialogs2.pc
+2026-12-13 10:41:25,906 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6SvgWidgets.pc
+2026-12-13 10:41:25,906 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6LabsAnimation.pc
+2026-12-13 10:41:25,907 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickWidgets.pc
+2026-12-13 10:41:25,908 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Network.pc
+2026-12-13 10:41:25,908 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Widgets.pc
+2026-12-13 10:41:25,909 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QmlNetwork.pc
+2026-12-13 10:41:25,909 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2Material.pc
+2026-12-13 10:41:25,911 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QmlXmlListModel.pc
+2026-12-13 10:41:25,911 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6OpenGL.pc
+2026-12-13 10:41:25,912 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6LabsFolderListModel.pc
+2026-12-13 10:41:25,913 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickEffects.pc
+2026-12-13 10:41:25,913 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6UiPlugin.pc
+2026-12-13 10:41:25,914 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2FluentWinUI3StyleImpl.pc
+2026-12-13 10:41:25,914 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Gui.pc
+2026-12-13 10:41:25,915 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2Fusion.pc
+2026-12-13 10:41:25,915 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6LabsWavefrontMesh.pc
+2026-12-13 10:41:25,915 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QmlCompiler.pc
+2026-12-13 10:41:25,916 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickVectorImage.pc
+2026-12-13 10:41:25,916 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6OpenGLWidgets.pc
+2026-12-13 10:41:25,916 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6LabsQmlModels.pc
+2026-12-13 10:41:25,916 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickVectorImageHelpers.pc
+2026-12-13 10:41:25,917 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2Basic.pc
+2026-12-13 10:41:25,917 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2.pc
+2026-12-13 10:41:25,917 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2ImagineStyleImpl.pc
+2026-12-13 10:41:25,918 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QmlIntegration.pc
+2026-12-13 10:41:25,918 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QmlCore.pc
+2026-12-13 10:41:25,918 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickLayouts.pc
+2026-12-13 10:41:25,918 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6LabsPlatform.pc
+2026-12-13 10:41:25,919 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Svg.pc
+2026-12-13 10:41:25,919 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Core.pc
+2026-12-13 10:41:25,920 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6LabsSynchronizer.pc
+2026-12-13 10:41:25,920 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2FusionStyleImpl.pc
+2026-12-13 10:41:25,920 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickDialogs2Utils.pc
+2026-12-13 10:41:25,920 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QmlMeta.pc
+2026-12-13 10:41:25,921 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2MaterialStyleImpl.pc
+2026-12-13 10:41:25,921 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6PrintSupport.pc
+2026-12-13 10:41:25,921 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Sql.pc
+2026-12-13 10:41:25,922 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QmlModels.pc
+2026-12-13 10:41:25,922 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6Platform.pc
+2026-12-13 10:41:25,922 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QmlLocalStorage.pc
+2026-12-13 10:41:25,923 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/pkgconfig/Qt6QuickControls2IOSStyleImpl.pc
+2026-12-13 10:41:25,923 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6DeviceDiscoverySupport.prl
+2026-12-13 10:41:25,924 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6QuickControlsTestUtils.prl
+2026-12-13 10:41:25,925 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6QmlToolingSettings.prl
+2026-12-13 10:41:25,925 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6ExamplesAssetDownloader.prl
+2026-12-13 10:41:25,927 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6QmlAssetDownloader.prl
+2026-12-13 10:41:25,927 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6QmlTypeRegistrar.prl
+2026-12-13 10:41:25,927 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6QmlLS.prl
+2026-12-13 10:41:25,928 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6QuickTestUtils.prl
+2026-12-13 10:41:25,928 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6QmlDebug.prl
+2026-12-13 10:41:25,928 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6PacketProtocol.prl
+2026-12-13 10:41:25,928 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6QmlDom.prl
+2026-12-13 10:41:25,928 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6FbSupport.prl
+2026-12-13 10:41:25,929 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6QmlFormat.prl
+2026-12-13 10:41:25,929 - aqt.updater - INFO - updater 133745325328256 Patching /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos/lib/libQt6ExampleIcons.prl
+2026-12-13 10:41:25,929 - aqt.main - INFO - installer 133745325328256 Finished installation
+2026-12-13 10:41:25,929 - aqt.main - INFO - installer 133745325328256 Time elapsed: 495.58429421 second

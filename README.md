@@ -14,15 +14,15 @@ Unicode keyboard..</td>
 </table>
 
 
-The editor runs on Linux, Windows, and Android. You can open, edit, and save
+The editor runs on Linux, Windows, macOS, Termux, and Android. You can open, edit, and save
 Unicode text documents in UTF-8 (with or without BOM), UTF-16 LE/BE, or BOM-marked
 UTF-32 LE/BE. Invalid UTF data is rejected instead of silently replaced. All
 settings, language data, readings, Unicode character names, and user-visible
 strings are embedded from the `assets/` directory through Qt resources.
 
-### Summer Avestan Editor V 1.1.1 on Linux Desktop
+### Summer Avestan Editor V 1.2.0 on Linux Desktop
 
-![Summer Avestan Editor V 1.1.1 on Linux Desktop](img/SummerAvestanEditor.png)
+![Summer Avestan Editor V 1.2.0 on Linux Desktop](img/SummerAvestanEditor.png)
 
 
 ## Run and build
@@ -91,8 +91,15 @@ dist/
 │   └── platforms/ imageformats/ iconengines/ styles/ tls/ ...
 ├── Termux-arm64/
 │   └── SummerAvestanEditor-Termux-arm64
-└── Android-arm64/
-    └── SummerAvestanEditor-Android-arm64.apk
+├── Android-arm64/
+│   └── SummerAvestanEditor-Android-arm64.apk
+├── macOS-amd64/
+│   └── SummerAvestanEditor-macOS-amd64
+├── macOS-arm64/
+│   └── SummerAvestanEditor-macOS-arm64
+└── macOS-universal/
+    ├── SummerAvestanEditor-macOS-universal
+    └── Frameworks/ (QtCore, QtGui, QtWidgets, QtDBus)
 ```
 
 Windows dependencies are bundled automatically via `windeployqt` (run under Wine on

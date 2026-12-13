@@ -26,7 +26,7 @@
 # ==============================================================================
 
 APP     ?= SummerAvestanEditor
-VERSION ?= 1.1.1
+VERSION ?= 1.2.0
 PROJECT ?= AvestanEditor.pro
 DIST    ?= dist
 JOBS    ?= $(shell nproc 2>/dev/null || echo 2)
@@ -75,13 +75,14 @@ else
 NATIVE := linux
 endif
 
-.PHONY: all $(NATIVE) linux termux windows android build test clean help \
+.PHONY: all $(NATIVE) linux termux windows macos android build test clean help \
         linux-amd64 linux-arm64 linux-386 \
         termux-arm64 termux-arm termux-amd64 \
         windows-amd64 windows-arm64 windows-386 \
+        macos-amd64 macos-arm64 macos-universal \
         android-arm64 android-arm android-amd64
 
-all: linux-amd64 windows-amd64 termux-arm64 android-arm64
+all: linux-amd64 windows-amd64 termux-arm64 android-arm64 macos
 
 # ------------------------------------------------------------------------------
 # Generic desktop build: (1) OS label, (2) arch, (3) qmake, (4) qmake args,
@@ -176,6 +177,62 @@ windows-amd64:
 		cd "$(DIST)/Windows-amd64" && wine "$(WINDOWS_CMAKE_TARGET_QT)/bin/windeployqt.exe" --no-translations --no-system-d3d-compiler "$(APP)-Windows-amd64.exe" >/dev/null 2>&1 || true; \
 	fi
 	@echo ">>> $(DIST)/Windows-amd64/$(APP)-Windows-amd64.exe"
+
+# macOS builds -----------------------------------------------------------------
+OSXCROSS ?= /home/asohishn/Documents/Apps/Apple/osxcross
+MAC_QT ?= /home/asohishn/Documents/Apps/Qt/aqt-mac/6.10.2/macos
+MAC_HOST_QT ?= /home/asohishn/Documents/Apps/Qt/aqt-host/6.10.2/gcc_64
+
+MACOS_CMAKE_BUILD_DIR_AMD64 ?= $(DIST)/build/macOS-amd64-cmake
+MACOS_CMAKE_BUILD_DIR_ARM64 ?= $(DIST)/build/macOS-arm64-cmake
+
+macos-amd64:
+	@command -v "$(OSXCROSS)/target/bin/x86_64-apple-darwin24.1-clang" >/dev/null 2>&1 || { echo "error: osxcross x86_64 clang not found"; exit 1; }
+	@echo ">>> Building $(APP)-macOS-amd64"
+	@cmake -S "$(CURDIR)" -B "$(MACOS_CMAKE_BUILD_DIR_AMD64)" \
+		-DCMAKE_TOOLCHAIN_FILE="$(CURDIR)/macos-x86_64.toolchain.cmake" \
+		-DCMAKE_BUILD_TYPE=Release \
+		-DQT_HOST_PATH="$(MAC_HOST_QT)" \
+		-DQt6_DIR="$(MAC_QT)/lib/cmake/Qt6"
+	@cmake --build "$(MACOS_CMAKE_BUILD_DIR_AMD64)" -j"$(JOBS)"
+	@test -f "$(MACOS_CMAKE_BUILD_DIR_AMD64)/AvestanEditor" || { echo "error: macOS amd64 binary not produced"; exit 1; }
+	@mkdir -p "$(DIST)/macOS-amd64/Frameworks"
+	@cp "$(MACOS_CMAKE_BUILD_DIR_AMD64)/AvestanEditor" "$(DIST)/macOS-amd64/$(APP)-macOS-amd64"
+	@for fw in QtCore QtGui QtWidgets QtDBus; do \
+		cp -R "$(MAC_QT)/lib/$$fw.framework" "$(DIST)/macOS-amd64/Frameworks/"; \
+	done
+	@$(OSXCROSS)/target/bin/x86_64-apple-darwin24.1-install_name_tool -add_rpath @executable_path/Frameworks "$(DIST)/macOS-amd64/$(APP)-macOS-amd64" 2>/dev/null || true
+	@echo ">>> $(DIST)/macOS-amd64/$(APP)-macOS-amd64"
+
+macos-arm64:
+	@command -v "$(OSXCROSS)/target/bin/arm64-apple-darwin24.1-clang" >/dev/null 2>&1 || { echo "error: osxcross arm64 clang not found"; exit 1; }
+	@echo ">>> Building $(APP)-macOS-arm64"
+	@cmake -S "$(CURDIR)" -B "$(MACOS_CMAKE_BUILD_DIR_ARM64)" \
+		-DCMAKE_TOOLCHAIN_FILE="$(CURDIR)/macos-arm64.toolchain.cmake" \
+		-DCMAKE_BUILD_TYPE=Release \
+		-DQT_HOST_PATH="$(MAC_HOST_QT)" \
+		-DQt6_DIR="$(MAC_QT)/lib/cmake/Qt6"
+	@cmake --build "$(MACOS_CMAKE_BUILD_DIR_ARM64)" -j"$(JOBS)"
+	@test -f "$(MACOS_CMAKE_BUILD_DIR_ARM64)/AvestanEditor" || { echo "error: macOS arm64 binary not produced"; exit 1; }
+	@mkdir -p "$(DIST)/macOS-arm64/Frameworks"
+	@cp "$(MACOS_CMAKE_BUILD_DIR_ARM64)/AvestanEditor" "$(DIST)/macOS-arm64/$(APP)-macOS-arm64"
+	@for fw in QtCore QtGui QtWidgets QtDBus; do \
+		cp -R "$(MAC_QT)/lib/$$fw.framework" "$(DIST)/macOS-arm64/Frameworks/"; \
+	done
+	@$(OSXCROSS)/target/bin/arm64-apple-darwin24.1-install_name_tool -add_rpath @executable_path/Frameworks "$(DIST)/macOS-arm64/$(APP)-macOS-arm64" 2>/dev/null || true
+	@echo ">>> $(DIST)/macOS-arm64/$(APP)-macOS-arm64"
+
+macos-universal: macos-amd64 macos-arm64
+	@mkdir -p "$(DIST)/macOS-universal/Frameworks"
+	@$(OSXCROSS)/target/bin/x86_64-apple-darwin24.1-lipo -create \
+		"$(DIST)/macOS-amd64/$(APP)-macOS-amd64" \
+		"$(DIST)/macOS-arm64/$(APP)-macOS-arm64" \
+		-output "$(DIST)/macOS-universal/$(APP)-macOS-universal"
+	@cp -R "$(DIST)/macOS-amd64/Frameworks/"* "$(DIST)/macOS-universal/Frameworks/"
+	@$(OSXCROSS)/target/bin/x86_64-apple-darwin24.1-lipo -info "$(DIST)/macOS-universal/$(APP)-macOS-universal"
+	@echo ">>> $(DIST)/macOS-universal/$(APP)-macOS-universal"
+
+macos: macos-universal
 
 # Android builds ---------------------------------------------------------------
 
