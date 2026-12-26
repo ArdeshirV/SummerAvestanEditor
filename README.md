@@ -68,6 +68,31 @@ which makes `find_package(Qt6)` fail before compilation; the qmake project is
 the canonical, working build path. Android packaging follows the usual Qt for
 Android workflow (`androiddeployqt` with the Android SDK/NDK).
 
+### Windows native build
+
+Use Qt's own MinGW kit, not a system MinGW: Qt 6.12.1 static libraries are
+linked with the matching `Qt\Tools\mingw1510_64` toolchain. A system MinGW
+14.2 toolchain fails at link time with `undefined reference to __imp___argc`
+from `libQt6EntryPoint.a`.
+
+```powershell
+$env:PATH = "D:\Documents\Apps\Qt\Tools\mingw1510_64\bin;D:\Documents\Apps\Qt\6.12.1\mingw_64\bin;$env:PATH"
+New-Item -ItemType Directory -Force build-qmake | Out-Null
+Set-Location build-qmake
+qmake6 ..\AvestanEditor.pro
+mingw32-make -f Makefile.Release -j4
+.\release\avestan-editor.exe
+```
+
+The executable needs `Qt6Core.dll`, `Qt6Gui.dll`, `Qt6Widgets.dll` and the
+Qt plugins on `PATH` (or use `windeployqt`). Run the test executables with
+`QT_QPA_PLATFORM=offscreen` on a headless session.
+
+Verified locally on 2026-12-27 (Windows x64, Qt 6.12.1, MinGW GCC 15.10):
+release build succeeds, editor window launches, and all four Qt Test suites
+pass (`test_document` 11, `test_config` 10, `test_keyboard` 10, `test_editor`
+5; 36 passed, 0 failed).
+
 ## Distribution layout
 
 After `make all`, each target platform is placed in its own subdirectory under

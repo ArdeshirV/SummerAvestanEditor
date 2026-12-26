@@ -1,0 +1,20 @@
+{
+  "repository": "ArdeshirV/SummerAvestanEditor",
+  "branch": "main",
+  "version": "1.2.0",
+  "verified_head": "da0fc40",
+  "remote_synced": true,
+  "platform_runtime": {
+    "Windows x64 (Qt 6.12.1, MinGW GCC 15.10.0)": "qmake release build OK; editor launched (PID verified, window responsive); Qt Test 4 suites: test_document 11, test_config 10, test_keyboard 10, test_editor 5 (36 passed, 0 failed)",
+    "Linux x86_64": "build expected via qmake6 + make; not re-verified in this cycle",
+    "macOS / Termux / Android": "cross-build scripts present; runtime not verified"
+  },
+  "toolchain": {
+    "qt": "D:\\Documents\\Apps\\Qt\\6.12.1\\mingw_64",
+    "mingw": "D:\\Documents\\Apps\\Qt\\Tools\\mingw1510_64",
+    "canonical_build": "qmake6 ..\\AvestanEditor.pro && mingw32-make -f Makefile.Release -j4"
+  },
+  "blockers": [
+    "System MinGW 14.2 incompatible with Qt 6.12.1 static libs (__imp___argc); use Qt Tools mingw1510_64."
+  ]
+}

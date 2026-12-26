@@ -74,6 +74,31 @@ Qt را همراه دارند (یک هدف GTK3 آویزان)، و همین با
 بسته‌بندی اندروید از روند معمول Qt for Android
 (`androiddeployqt` همراه با Android SDK/NDK) پیروی می‌کند.
 
+### ساخت بومی در ویندوز
+
+از کیت MinGW خود Qt استفاده کنید، نه MinGW سیستم: کتابخانه‌های ثابت Qt 6.12.1 با
+زنجیره‌ابزار متناظر `Qt\Tools\mingw1510_64` پیوند می‌خورند. زنجیره‌ابزار MinGW
+14.2 سیستم در زمان پیوند با خطای `undefined reference to __imp___argc` از
+`libQt6EntryPoint.a` شکست می‌خورد.
+
+```powershell
+$env:PATH = "D:\Documents\Apps\Qt\Tools\mingw1510_64\bin;D:\Documents\Apps\Qt\6.12.1\mingw_64\bin;$env:PATH"
+New-Item -ItemType Directory -Force build-qmake | Out-Null
+Set-Location build-qmake
+qmake6 ..\AvestanEditor.pro
+mingw32-make -f Makefile.Release -j4
+.\release\avestan-editor.exe
+```
+
+فایل اجرایی به `Qt6Core.dll`، `Qt6Gui.dll`، `Qt6Widgets.dll` و افزونه‌های Qt روی
+`PATH` نیاز دارد (یا از `windeployqt` استفاده کنید). برای اجرای آزمون‌ها در نشست
+بدون نمایشگر، `QT_QPA_PLATFORM=offscreen` را تنظیم کنید.
+
+آزمایش محلی در 2026-12-27 (ویندوز x64، Qt 6.12.1، MinGW GCC 15.10): ساخت
+انتشار موفق بود، پنجرهٔ ویرایشگر اجرا شد و هر چهار مجموعهٔ آزمون Qt Test قبول
+شدند (`test_document` 11، `test_config` 10، `test_keyboard` 10، `test_editor` 5؛
+36 قبول، 0 رد).
+
 
 ## چیدمان بستهٔ توزیع
 
